@@ -123,7 +123,7 @@ export default function EntryGate({ data, onEnter }: EntryGateProps) {
                 animation: "float 4s ease-in-out infinite",
               }}
             >
-              🌸
+              🌷
             </div>
 
             {/* Names */}

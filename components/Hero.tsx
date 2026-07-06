@@ -147,7 +147,7 @@ export default function Hero({ data }: HeroProps) {
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
           style={{ fontSize: "3rem" }}
         >
-          🌸
+          🌷
         </motion.div>
 
         {/* God quote */}

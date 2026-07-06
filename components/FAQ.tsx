@@ -18,7 +18,7 @@ export default function FAQ({ data }: FaqProps) {
     <section
       id="faq"
       style={{
-        background: "var(--cream)",
+        background: "var(--cream-2)",
         padding: "5rem 1.5rem",
       }}
     >

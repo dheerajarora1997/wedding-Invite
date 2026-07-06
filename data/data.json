@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Navneet & Dheeraj | Wedding Invitation",
-    "description": "Join us in celebrating the union of Navneet & Dheeraj on November 15, 2025. A beautiful wedding celebration you won't want to miss.",
+    "description": "Join us in celebrating the union of Navneet & Dheeraj on November 22, 2026. A beautiful wedding celebration you won't want to miss.",
     "ogImage": "https://i.ibb.co/Z6mZjgyj/INVIFEST-BY-AASTHA-1.jpg",
     "ogUrl": "",
     "twitterCard": "summary_large_image",
@@ -29,19 +29,18 @@
     "backgroundImage": "/hero-bg.png",
     "groomName": "Dheeraj",
     "brideName": "Navneet",
-    "weddingDate": "November 15, 2025",
+    "weddingDate": "November 22, 2026",
     "hintText": "Tap anywhere to enter ✨",
     "iconImage": "/favicon.svg",
     "particleCount": 30
   },
   "navbar": {
-    "logo": "P & A",
+    "logo": "D & N",
     "links": [
       { "label": "Home", "href": "#hero" },
       { "label": "Story", "href": "#story" },
       { "label": "Events", "href": "#events" },
       { "label": "Venue", "href": "#venue" },
-      { "label": "RSVP", "href": "#rsvp" },
       { "label": "FAQ", "href": "#faq" }
     ]
   },
@@ -59,8 +58,8 @@
   "countdown": {
     "quote": "Every love story is beautiful, but ours is our favourite.",
     "scriptText": "Counting down to forever",
-    "targetDate": "2025-11-15T10:00:00+05:30",
-    "displayDate": "15 · November · 2025",
+    "targetDate": "2026-11-22T10:00:00+05:30",
+    "displayDate": "22 · November · 2026",
     "labels": {
       "days": "Days",
       "hours": "Hours",
@@ -99,28 +98,28 @@
     "items": [
       {
         "id": "tl-1",
-        "year": "2019",
+        "year": "2022",
         "title": "First Meeting",
         "description": "We met at a mutual friend's gathering and instantly felt a connection that was hard to explain.",
         "image": "/couple.png"
       },
       {
         "id": "tl-2",
-        "year": "2021",
+        "year": "2022",
         "title": "Our First Date",
         "description": "A rainy evening at a little café, sharing stories and laughter that lasted until midnight.",
         "image": "/couple.png"
       },
       {
         "id": "tl-3",
-        "year": "2023",
+        "year": "2025",
         "title": "The Proposal",
         "description": "Under a sky full of stars, Dheeraj got down on one knee and Navneet said yes with tears of joy.",
         "image": "/couple.png"
       },
       {
         "id": "tl-4",
-        "year": "2025",
+        "year": "2026",
         "title": "Forever Begins",
         "description": "Now we embark on the most beautiful chapter of our lives together.",
         "image": "/couple.png"
@@ -134,13 +133,13 @@
       {
         "id": "haldi",
         "name": "Haldi Ceremony",
-        "date": "13 November 2025",
-        "time": "10:00 AM onwards",
-        "venue": "Sharma Residence",
-        "venueAddress": "42, Rose Garden Colony, Jaipur, Rajasthan",
+        "date": "12 November 2026",
+        "time": "11:00 AM onwards",
+        "venue": "Arora Address",
+        "venueAddress": "",
         "mapsUrl": "https://maps.google.com",
         "backgroundImage": "/haldi-bg.png",
-        "darkText": false,
+        "darkText": true,
         "tagline": "Come dressed in shades of yellow and green. Bring your dancing shoes!",
         "dressCode": {
           "label": "Dress Code",
@@ -154,14 +153,14 @@
       },
       {
         "id": "mehendi",
-        "name": "Mehendi Night",
-        "date": "14 November 2025",
+        "name": "Mehendi & DJ Night",
+        "date": "12 November 2026",
         "time": "6:00 PM onwards",
-        "venue": "The Grand Banquet",
-        "venueAddress": "Palace Road, Civil Lines, Jaipur, Rajasthan",
+        "venue": "Arora Address",
+        "venueAddress": "",
         "mapsUrl": "https://maps.google.com",
         "backgroundImage": "/mehendi-bg.png",
-        "darkText": false,
+        "darkText": true,
         "tagline": "An evening of henna, music, and celebration. Wear your most colourful outfit!",
         "dressCode": {
           "label": "Dress Code",
@@ -176,11 +175,11 @@
       {
         "id": "wedding",
         "name": "Wedding Ceremony",
-        "date": "15 November 2025",
+        "date": "22 November 2026",
         "time": "10:00 AM — Muhurat: 11:11 AM",
-        "venue": "Rambagh Palace",
-        "venueAddress": "Bhawani Singh Rd, Rambagh, Jaipur, Rajasthan 302005",
-        "mapsUrl": "https://maps.google.com/maps?q=Rambagh+Palace+Jaipur",
+        "venue": "Royal Pepper Banquet Hall (Krish)",
+        "venueAddress": "C-94, Ring Rd, Block B, Poorbi Shalimar Bag, Wazirpur, Delhi, 110052",
+        "mapsUrl": "https://www.google.com/maps/place/Royal+Pepper+Banquet+hall+(Krish):+Wazirpur/@28.7029749,77.1690587,17z/data=!3m1!4b1!4m6!3m5!1s0x390d02224bffa7cd:0xacdd63d0da275c8!8m2!3d28.7029749!4d77.1690587!16s%2Fg%2F1hdzzflql!5m1!1e1?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3Dˀ",
         "backgroundImage": "/wedding-bg.png",
         "darkText": true,
         "tagline": "Witness the sacred union of two souls. Traditional Indian wedding attire requested.",
@@ -200,8 +199,8 @@
     "sectionLabel": "The Venue",
     "heading": "Where We Say 'I Do'",
     "description": "A grand celebration set amidst the royal splendour of the Pink City",
-    "venueName": "Rambagh Palace",
-    "venueAddress": "Bhawani Singh Rd, Rambagh, Jaipur, Rajasthan 302005",
+    "venueName": "Royal Pepper Banquet Hall (Krish): Wazirpur",
+    "venueAddress": "C-94, Ring Rd, Block B, Poorbi Shalimar Bag, Wazirpur, Delhi, 110052",
     "mapsUrl": "https://maps.google.com/maps?q=Rambagh+Palace+Jaipur",
     "image": "/venue.png"
   },
@@ -234,7 +233,7 @@
       {
         "id": "faq-2",
         "question": "Is there parking available at the venue?",
-        "answer": "Yes, ample parking is available at Rambagh Palace. Valet parking will also be provided. We also recommend carpooling or using ride-sharing services as the wedding venue can get crowded."
+        "answer": "Yes, ample parking is available at Royal Pepper Banquet hall (Krish). Valet parking will also be provided. We also recommend carpooling or using ride-sharing services as the wedding venue can get crowded."
       },
       {
         "id": "faq-3",
@@ -254,7 +253,7 @@
       {
         "id": "faq-6",
         "question": "Will accommodation be arranged for outstation guests?",
-        "answer": "We have reserved a block of rooms at Rambagh Palace and nearby hotels for outstation guests at special rates. Please contact us via WhatsApp and we will share the details and booking codes."
+        "answer": "We have reserved a block of rooms at Royal Pepper Banquet hall (Krish) and nearby hotels for outstation guests at special rates. Please contact us via WhatsApp and we will share the details and booking codes."
       }
     ]
   },
@@ -263,8 +262,8 @@
     "regards": "With love & gratitude",
     "coupleNames": "Navneet & Dheeraj",
     "credit": "Digital Invitation by",
-    "creditLink": "https://invifest.in",
-    "creditLinkText": "Invifest",
+    "creditLink": "https://www.linkedin.com/in/dheerajarora1997/",
+    "creditLinkText": "Dheeraj & Navneet",
     "socialLinks": [
       { "platform": "instagram", "url": "https://instagram.com", "icon": "Instagram" },
       { "platform": "whatsapp", "url": "https://wa.me/919876543210", "icon": "MessageCircle" }

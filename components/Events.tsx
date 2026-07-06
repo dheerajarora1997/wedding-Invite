@@ -98,11 +98,12 @@ function EventCard({ event, index }: EventCardProps) {
             inset: 0,
             display: "flex",
             flexDirection: "column",
-            justifyContent: "flex-start",
+            justifyContent: "center",
             alignItems: "center",
             padding: "18% 1rem 15%",
             textAlign: "center",
             pointerEvents: "none",
+            background: "rgba(0,0,0,0.2)",
           }}
         >
           {/* Event name */}

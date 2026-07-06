@@ -56,7 +56,7 @@ export default function Home() {
           <Timeline data={typedData.timeline} />
           <Events data={typedData.events} />
           <Venue data={typedData.venue} />
-          <RSVP data={typedData.rsvp} />
+          {/* <RSVP data={typedData.rsvp} /> */}
           <FAQ data={typedData.faq} />
         </main>
 

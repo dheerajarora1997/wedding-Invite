@@ -76,8 +76,8 @@ function TimelineItem({ item, index, isLeft }: TimelineItemProps) {
         justifyContent: isLeft ? "flex-start" : "flex-end",
         marginBottom: "3rem",
         position: "relative",
-        paddingLeft: isLeft ? 0 : "50%",
-        paddingRight: isLeft ? "50%" : 0,
+        paddingLeft: isLeft ? 0 : "1px",
+        paddingRight: isLeft ? "1px" : 0,
       }}
     >
       {/* Dot */}
