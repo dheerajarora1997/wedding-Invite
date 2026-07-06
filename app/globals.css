@@ -1,0 +1,227 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Tenor+Sans&family=Italianno&family=Tangerine:wght@700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+@import "tailwindcss";
+
+
+:root {
+  --cream: #fdfbf7;
+  --cream-2: #faf5f0;
+  --cream-3: #f2eae1;
+  --sage: #e2b4b1;
+  --sage-dark: #ba7a76;
+  --sage-deep: #8a4f4c;
+  --sage-light: #f7dcda;
+  --sage-pale: #fff9f8;
+  --sage-border: #eac9c7;
+  --gold: #d4af37;
+  --gold-light: #e8ce73;
+  --gold-pale: #f7efc8;
+  --text-dark: #2c2a29;
+  --text-mid: #5a5552;
+  --text-light: #8c8480;
+  --border: #f0e5db;
+  --white: #fff;
+  --primary-rgb: 226, 180, 177;
+  --primary-dark-rgb: 186, 122, 118;
+  --primary-deep-rgb: 138, 79, 76;
+  --accent-rgb: 212, 175, 55;
+  --shadow: 0 24px 64px -12px rgba(138, 79, 76, 0.12);
+  --shadow-sm: 0 8px 24px rgba(138, 79, 76, 0.06);
+  --shadow-md: 0 16px 48px -8px rgba(138, 79, 76, 0.14);
+  --font-display: "Italianno", cursive;
+  --font-body: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Tenor Sans", sans-serif;
+  --font-script: "Italianno", cursive;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background: var(--cream);
+  color: var(--text-dark);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+img, video {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-family: inherit;
+  outline: none !important;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Section performance */
+section {
+  content-visibility: auto;
+  contain-intrinsic-size: 800px;
+}
+
+#hero-section {
+  content-visibility: visible;
+}
+
+/* Font utilities */
+.font-display {
+  font-family: var(--font-display);
+}
+.font-body {
+  font-family: var(--font-body);
+}
+.font-sans-custom {
+  font-family: var(--font-sans);
+}
+.font-script {
+  font-family: "Tangerine", cursive;
+}
+
+/* Shimmer animation */
+.shimmer {
+  background: linear-gradient(
+    105deg,
+    var(--sage-deep) 15%,
+    var(--sage-dark) 30%,
+    var(--sage) 45%,
+    var(--sage-light) 55%,
+    var(--sage-dark) 70%,
+    var(--sage-deep) 85%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200%;
+  animation: shimmer 4.5s linear infinite;
+}
+
+@keyframes shimmer {
+  to {
+    background-position: 200%;
+  }
+}
+
+/* Float animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Bounce animation */
+@keyframes bounce-gentle {
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-8px); }
+  60% { transform: translateY(-4px); }
+}
+
+/* Fade in */
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Twinkle for particles */
+@keyframes twinkle {
+  0%, 100% { opacity: 0; transform: scale(0.5); }
+  50% { opacity: 0.8; transform: scale(1.2); }
+}
+
+/* Pulse */
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+/* CTA shimmer */
+@keyframes ctaShimmer {
+  0% { background-position: 0%; }
+  50% { background-position: 100%; }
+  100% { background-position: 0%; }
+}
+
+/* Hint breathe */
+@keyframes hint-breathe {
+  0%, 100% { opacity: 0.55; transform: translate(-50%) translateY(0); }
+  50% { opacity: 0.95; transform: translate(-50%) translateY(-3px); }
+}
+
+/* Scroll indicator */
+@media (max-width: 768px) {
+  html, body {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Section label */
+.sec-label {
+  font-family: var(--font-sans);
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-align: center;
+  margin-bottom: 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+  display: block;
+}
+
+/* Section heading */
+.sec-heading {
+  font-family: var(--font-display);
+  color: var(--sage-dark);
+  text-align: center;
+  margin-bottom: 0.5rem;
+  font-size: clamp(2.8rem, 9vw, 4.5rem);
+  line-height: 1.1;
+}
+
+/* Gold divider */
+.gold-divider {
+  width: 60px;
+  height: 1px;
+  background: var(--gold-light);
+  margin: 1.5rem auto;
+}
+
+/* Polaroid card */
+.polaroid {
+  background: #fff;
+  border-radius: 4px;
+  padding: 15px 15px 60px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1), 0 5px 15px rgba(0,0,0,0.06);
+  position: relative;
+}
+
+.polaroid-caption {
+  font-family: var(--font-display);
+  color: var(--sage-deep);
+  text-align: center;
+  font-size: 1.8rem;
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+}
