@@ -1,11 +1,11 @@
 {
   "seo": {
-    "title": "Priya & Arjun | Wedding Invitation",
-    "description": "Join us in celebrating the union of Priya & Arjun on November 15, 2025. A beautiful wedding celebration you won't want to miss.",
+    "title": "Navneet & Dheeraj | Wedding Invitation",
+    "description": "Join us in celebrating the union of Navneet & Dheeraj on November 15, 2025. A beautiful wedding celebration you won't want to miss.",
     "ogImage": "https://i.ibb.co/Z6mZjgyj/INVIFEST-BY-AASTHA-1.jpg",
-    "ogUrl": "https://priya-arjun-wedding.vercel.app/",
+    "ogUrl": "",
     "twitterCard": "summary_large_image",
-    "keywords": "wedding invitation, Priya Arjun wedding, Indian wedding, digital invitation"
+    "keywords": "wedding invitation, Navneet Dheeraj wedding, Indian wedding, digital invitation"
   },
   "theme": {
     "cream": "#fdfbf7",
@@ -27,8 +27,8 @@
   },
   "entryGate": {
     "backgroundImage": "/hero-bg.png",
-    "groomName": "Arjun",
-    "brideName": "Priya",
+    "groomName": "Dheeraj",
+    "brideName": "Navneet",
     "weddingDate": "November 15, 2025",
     "hintText": "Tap anywhere to enter ✨",
     "iconImage": "/favicon.svg",
@@ -48,8 +48,8 @@
   "hero": {
     "godQuote": "\"And He it is who has created man from water, then He has established relationships of lineage and marriage.\" — Al-Quran 25:54",
     "introText": "With the blessings of our families, we joyfully invite you to celebrate our union",
-    "groomName": "Arjun",
-    "brideName": "Priya",
+    "groomName": "Dheeraj",
+    "brideName": "Navneet",
     "groomParents": "Son of Mr. Rajesh Sharma & Mrs. Kavita Sharma",
     "brideParents": "Daughter of Mr. Suresh Mehta & Mrs. Anita Mehta",
     "iconImage": "/hero-bg.png",
@@ -115,7 +115,7 @@
         "id": "tl-3",
         "year": "2023",
         "title": "The Proposal",
-        "description": "Under a sky full of stars, Arjun got down on one knee and Priya said yes with tears of joy.",
+        "description": "Under a sky full of stars, Dheeraj got down on one knee and Navneet said yes with tears of joy.",
         "image": "/couple.png"
       },
       {
@@ -261,7 +261,7 @@
   "footer": {
     "message": "With overflowing hearts, we look forward to creating beautiful memories with each one of you. Your presence will make our special day even more meaningful and complete.",
     "regards": "With love & gratitude",
-    "coupleNames": "Priya & Arjun",
+    "coupleNames": "Navneet & Dheeraj",
     "credit": "Digital Invitation by",
     "creditLink": "https://invifest.in",
     "creditLinkText": "Invifest",
@@ -279,7 +279,7 @@
   "whatsapp": {
     "enabled": true,
     "phoneNumber": "+919876543210",
-    "message": "Hi! I just saw your beautiful wedding invitation. Congratulations to Priya and Arjun! 🎉",
+    "message": "Hi! I just saw your beautiful wedding invitation. Congratulations to Navneet and Dheeraj! 🎉",
     "label": "Share on WhatsApp"
   }
 }
